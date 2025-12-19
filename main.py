@@ -166,7 +166,7 @@ if __name__ == "__main__":
     print("=" * 80)
     print("\nAfter deploying, test with Cloudinary:")
     print(
-        "https://res.cloudinary.com/dgqfmuazf/image/fetch/http://YOUR_SERVER/fetch/aws-meta"
+        "https://res.cloudinary.com/dgqfmuazf/image/fetch/https://office-greenlungfish.onpella.app/fetch/aws-meta"
     )
     print("\nMonitor logs in real-time:")
     print("  tail -f ssrf_logs.txt")
